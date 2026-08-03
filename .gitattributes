@@ -1,0 +1,6 @@
+# These projects build and run on Linux/macOS — keep LF endings everywhere.
+* text=auto eol=lf
+*.c   text eol=lf
+*.h   text eol=lf
+*.sh  text eol=lf
+[Mm]akefile text eol=lf

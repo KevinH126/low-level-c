@@ -1,0 +1,34 @@
+# Build artifacts
+*.o
+*.out
+*.dSYM/
+
+# p1-malloc
+p1-malloc/memgrind
+p1-malloc/memtest
+p1-malloc/coalescingtest
+p1-malloc/doublefreetest
+p1-malloc/invalidpointertest
+p1-malloc/leaktest
+p1-malloc/offsetpointertest
+p1-malloc/reusetest
+
+# p2-file-similarity
+p2-file-similarity/compare
+
+# p3-shell
+p3-shell/mysh
+
+# p4-chat-server
+p4-chat-server/chatd
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
